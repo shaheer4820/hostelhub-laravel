@@ -1,0 +1,13 @@
+{
+  "build": {
+    "builder": "php",
+    "commands": {
+      "build": "composer install --no-dev --optimize-autoloader",
+      "start": "php artisan serve --host=0.0.0.0 --port=8000"
+    }
+  },
+  "deploy": {
+    "startCommand": "php artisan serve --host=0.0.0.0 --port=8000",
+    "healthcheckPath": "/login"
+  }
+}
